@@ -1,0 +1,49 @@
+name: Bug report
+description: Something does not work as expected in Jenila Mix.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing Jenila Mix. One problem per report, please.
+  - type: input
+    id: version
+    attributes:
+      label: Jenila Mix version
+      description: Shown in Jenila Mix › About Jenila Mix.
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and Mac model
+      placeholder: macOS 15.4, MacBook Air M1 8 GB
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Controller and audio interface
+      placeholder: Pioneer DDJ-1000SRT, built-in sound card
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Load a track on deck 1
+        2. Press SYNC
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostic
+    attributes:
+      label: Diagnostic or logs
+      description: Attach an exported diagnostic if Jenila Mix offers one, or drag a screenshot here.
